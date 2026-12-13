@@ -330,7 +330,7 @@ export default function StudentLoginPage() {
                                     </div>
 
                                     <div className="text-center">
-                                        <p className="text-sm font-extrabold text-[#075e59]">Scan & Pay ₹100</p>
+                                        <p className="text-sm font-extrabold text-[#075e59]">Scan & Pay ₹99</p>
                                         <p className="mt-1 text-[11px] text-slate-500">Use Google Pay, PhonePe, Paytm or any UPI application.</p>
                                     </div>
 
@@ -338,7 +338,7 @@ export default function StudentLoginPage() {
                                         <h4 className="text-xs font-extrabold uppercase tracking-wide text-[#075e59]">Payment Instructions</h4>
                                         <div className="flex items-start gap-2">
                                             <CheckCircle2 size={16} className="mt-0.5 shrink-0 text-[#075e59]" />
-                                            <p className="text-xs leading-5 text-slate-600">Pay the annual website maintenance fee of <strong>₹100</strong> using the above QR code.</p>
+                                            <p className="text-xs leading-5 text-slate-600">Pay the annual website maintenance fee of <strong>₹99</strong> using the above QR code.</p>
                                         </div>
                                         <div className="flex items-start gap-2">
                                             <CheckCircle2 size={16} className="mt-0.5 shrink-0 text-[#075e59]" />
