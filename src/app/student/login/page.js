@@ -315,7 +315,7 @@ export default function StudentLoginPage() {
                                         <p className="text-xs font-semibold text-slate-500">Annual Maintenance Fee</p>
                                         <div className="mt-1 flex items-center justify-center text-[#075e59]">
                                             <IndianRupee size={27} strokeWidth={2.8} />
-                                            <span className="text-4xl font-extrabold">100</span>
+                                            <span className="text-4xl font-extrabold">99</span>
                                             <span className="mt-2 text-lg font-bold">.00</span>
                                         </div>
                                         <p className="mt-1 text-xs font-medium text-slate-500">Valid for one year</p>
