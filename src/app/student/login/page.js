@@ -291,7 +291,7 @@ export default function StudentLoginPage() {
                                 onChange={(e) => setRegNumber(e.target.value)}
                                 disabled={step !== "check"}
                                 className={inputClass}
-                                placeholder="MVNJS&RVR2026001"
+                                placeholder=""
                                 autoComplete="username"
                                 required
                             />
