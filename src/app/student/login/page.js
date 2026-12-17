@@ -323,7 +323,7 @@ export default function StudentLoginPage() {
 
                                     <div className="mx-auto w-full max-w-[210px] rounded-2xl border border-[#075e59]/10 bg-white p-3 shadow-sm">
                                         <img
-                                            src="/images/maintenance-payment-qr.png"
+                                            src="/images/maintenance-payment-qr.jpeg"
                                             alt="Annual website maintenance payment QR code"
                                             className="aspect-square h-auto w-full object-contain"
                                         />
